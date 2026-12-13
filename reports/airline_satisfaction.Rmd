@@ -1,13 +1,13 @@
 ---
-title: "Airline satisfaction data"
+title: "Predviđanje zadovoljstva putnika u avio-saobraćaju"
 output:
+  word_document:
+    reference_docx: template.docx
+  pdf_document: default
   html_document:
     toc: true
     toc_float: true
     theme: cosmo
-  pdf_document: default
-  word_document:
-    reference_docx: template.docx
 ---
 
 ```{r setup, include=FALSE}
